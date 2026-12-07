@@ -15,7 +15,7 @@ except Exception:
 )
 
   SUPERADMIN_USER = "superadmin"
-  SUPERADMIN_PASS = "ahmad747admin"
+  SUPERADMIN_PASS = ""
 
 engine = create_engine(DB_URI, pool_pre_ping=True)
 
